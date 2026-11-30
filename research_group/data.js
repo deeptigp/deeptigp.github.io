@@ -78,7 +78,8 @@ const PEOPLE = {
       links: { Web: "https://cs-people.bu.edu/kmn5409/" } },
   ],
   ms: [
-    { name: "Sanjana Sanjeev Kumar", role: "MS Student", years: "2026–",
+    { name: "Sanjana", role: "MS Student", years: "2026–",
+      photo: "img/sanjana-sanjeev-kumar.jpg",
       links: { LinkedIn: "https://www.linkedin.com/in/sanjana-sanjeev-kumar/" } },
     { name: "Hoang Nguyen", role: "MS Student",
       links: { LinkedIn: "https://www.linkedin.com/in/hoang-nguyen-22843b1b2/" } },
